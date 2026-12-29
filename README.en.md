@@ -1,7 +1,6 @@
-> [!NOTE]
-> Compatible with DSH 0.2.x (see `engines.dsh` in `package.json`); tested against `0.2.0-rc.2`, `0.2.1-rc.5` and `0.2.2-rc.5` (each version installed into a profile on Linux CI).
-
 # dsh-gfm-alerts
+
+[![DSH compatible: 0.2.2-rc.5 | 0.3.0-rc.5 | 0.4.0-rc.1](assets/dsh-compat.svg)](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml)
 
 GitHub-flavored Markdown alerts for DSH, in two halves:
 
