@@ -3,6 +3,8 @@
 
 # dsh-gfm-alerts
 
+[![DSH compatibility](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml/badge.svg)](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml)
+
 GitHub-flavored Markdown alerts for DSH, in two halves:
 
 - replies that use GitHub's alert syntax are rendered the way GitHub renders them — a rounded box with a left color bar, an icon and a localized title, following the host's light and dark themes;
