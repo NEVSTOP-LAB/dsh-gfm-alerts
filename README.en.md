@@ -1,6 +1,6 @@
 # dsh-gfm-alerts
 
-[![DSH compatibility](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml/badge.svg)](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml)
+[![DSH compatible: 0.2.0-rc.2 | 0.2.1-rc.5 | 0.2.2-rc.5 | 0.3.0-rc.5 | 0.4.0-rc.1](assets/dsh-compat.svg)](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml)
 
 GitHub-flavored Markdown alerts for DSH, in two halves:
 

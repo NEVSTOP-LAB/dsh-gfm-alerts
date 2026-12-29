@@ -1,6 +1,6 @@
 # DSH 的 GitHub 提示块插件
 
-[![DSH compatibility](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml/badge.svg)](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml)
+[![DSH compatible: 0.2.0-rc.2 | 0.2.1-rc.5 | 0.2.2-rc.5 | 0.3.0-rc.5 | 0.4.0-rc.1](assets/dsh-compat.svg)](https://github.com/NEVSTOP-LAB/dsh-gfm-alerts/actions/workflows/dsh-compat.yml)
 
 **把回复里的 GitHub Markdown 提示块渲染成 GitHub 的提示框——圆角底、左侧色条、图标加本地化标题，浅色/深色主题跟随宿主。插件还会注入一条偏好，让模型在回复里优先用提示块强调信息。**
 
